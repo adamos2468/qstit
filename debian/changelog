@@ -1,3 +1,10 @@
+qstit (3.0.2-1) stable; urgency=medium
+
+  * Start the text rotation at 0 and the jump step at 0.2 s, instead of
+    whatever was left in memory
+
+ -- Adamos Ttofari <adamos2468@gmail.com>  Wed, 09 Dec 2026 23:12:40 +0100
+
 qstit (3.0.1-1) stable; urgency=medium
 
   * Fix the crash at start-up in optimised builds, which kept Qstit from
