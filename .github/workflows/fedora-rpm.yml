@@ -59,6 +59,15 @@ jobs:
           dnf -y install gdb valgrind rpmbuild/RPMS/x86_64/*.rpm
           .github/smoke-test.sh /usr/bin/qstit
 
+      # Clicks and arrow presses on a test script, checking the line on screen
+      # after each one (tests/navigation/navigation.cpp)
+      - name: Run the line navigation tests
+        working-directory: tests/navigation
+        run: |
+          qmake6
+          make -j"$(nproc)"
+          QT_QPA_PLATFORM=offscreen make check
+
       - uses: actions/upload-artifact@v4
         with:
           name: qstit-fedora-${{ matrix.fedora }}

@@ -12,3 +12,5 @@ Thumbs.db
 .qmake.stash
 tmp/
 src/qstit
+tests/navigation/navigation
+tests/navigation/target_wrapper.sh

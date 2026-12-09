@@ -87,6 +87,7 @@ class diaHelpSkin;
 class winMain : public QWidget
 {
     Q_OBJECT
+    friend class NavigationTest;                        // tests/navigation reads what is on screen
     public:
         winMain();
     private:
