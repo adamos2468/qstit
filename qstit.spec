@@ -1,5 +1,5 @@
 Name:           qstit
-Version:        3.0.1
+Version:        3.0.2
 Release:        1%{?dist}
 Summary:        Project and manipulate extra subtitles live
 License:        GPL-3.0-or-later
@@ -45,6 +45,10 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
 
 %changelog
+* Wed Dec 09 2026 Adamos Ttofari <adamos2468@gmail.com> - 3.0.2-1
+- Start the text rotation at 0 and the jump step at 0.2 s, instead of
+  whatever was left in memory
+
 * Sun Nov 22 2026 Adamos Ttofari <adamos2468@gmail.com> - 3.0.1-1
 - Fix the crash at start-up, which kept Qstit from launching
 
